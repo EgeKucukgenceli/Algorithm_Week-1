@@ -1,0 +1,19 @@
+Step 1: Start
+
+Step 2: Set sum = 0
+
+Step 3: Set counter = 1
+
+Step 4: Input a number num
+
+Step 5: Increase counter: counter = counter + 1
+
+Step 6: Check condition: If counter > 10  go to Step 10 , If counter ≤ 10  continue
+
+Step 7: Check if sum is even: If sum % 2 == 0  go to Step 8 , If False go back to Step 4
+
+Step 8: Add number to sum: sum = sum + num
+
+Step 9: Go back to Step 4
+
+Step 10: End
